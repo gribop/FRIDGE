@@ -5,12 +5,12 @@
   <Title>FRIDGE Диаграмма Ганта по WBS</Title>
   <ScheduleFromStart>1</ScheduleFromStart>
   <StartDate>2026-10-19T08:00:00</StartDate>
-  <FinishDate>2026-12-09T11:00:00</FinishDate>
-  <DefaultStartTime>08:00:00</DefaultStartTime>
-  <DefaultFinishTime>17:00:00</DefaultFinishTime>
+  <FinishDate>2026-12-14T11:00:00</FinishDate>
   <CalendarUID>1</CalendarUID>
-  <MinutesPerDay>480</MinutesPerDay>
-  <MinutesPerWeek>2400</MinutesPerWeek>
+  <DefaultStartTime>08:00:00</DefaultStartTime>
+  <DefaultFinishTime>15:00:00</DefaultFinishTime>
+  <MinutesPerDay>360</MinutesPerDay>
+  <MinutesPerWeek>1800</MinutesPerWeek>
   <DaysPerMonth>20</DaysPerMonth>
   <DefaultTaskType>2</DefaultTaskType>
   <DefaultFixedCostAccrual>3</DefaultFixedCostAccrual>
@@ -18,7 +18,7 @@
   <Calendars>
     <Calendar>
       <UID>1</UID>
-      <Name>FRIDGE Будни 8 часов</Name>
+      <Name>FRIDGE Будни 6 часов</Name>
       <IsBaseCalendar>1</IsBaseCalendar>
       <BaseCalendarUID>-1</BaseCalendarUID>
       <WeekDays>
@@ -36,7 +36,7 @@
             </WorkingTime>
             <WorkingTime>
               <FromTime>13:00:00</FromTime>
-              <ToTime>17:00:00</ToTime>
+              <ToTime>15:00:00</ToTime>
             </WorkingTime>
           </WorkingTimes>
         </WeekDay>
@@ -50,7 +50,7 @@
             </WorkingTime>
             <WorkingTime>
               <FromTime>13:00:00</FromTime>
-              <ToTime>17:00:00</ToTime>
+              <ToTime>15:00:00</ToTime>
             </WorkingTime>
           </WorkingTimes>
         </WeekDay>
@@ -64,7 +64,7 @@
             </WorkingTime>
             <WorkingTime>
               <FromTime>13:00:00</FromTime>
-              <ToTime>17:00:00</ToTime>
+              <ToTime>15:00:00</ToTime>
             </WorkingTime>
           </WorkingTimes>
         </WeekDay>
@@ -78,7 +78,7 @@
             </WorkingTime>
             <WorkingTime>
               <FromTime>13:00:00</FromTime>
-              <ToTime>17:00:00</ToTime>
+              <ToTime>15:00:00</ToTime>
             </WorkingTime>
           </WorkingTimes>
         </WeekDay>
@@ -92,7 +92,7 @@
             </WorkingTime>
             <WorkingTime>
               <FromTime>13:00:00</FromTime>
-              <ToTime>17:00:00</ToTime>
+              <ToTime>15:00:00</ToTime>
             </WorkingTime>
           </WorkingTimes>
         </WeekDay>
@@ -171,14 +171,95 @@
   </Calendars>
   <Tasks>
     <Task>
-      <UID>1</UID>
+      <UID>0</UID>
+      <ID>0</ID>
+      <Name>FRIDGE</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>0</WBS>
+      <OutlineNumber>0</OutlineNumber>
+      <OutlineLevel>0</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-19T08:00:00</Start>
+      <Finish>2026-12-14T11:00:00</Finish>
+      <Duration>PT243H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT313H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT243H0M0S</RemainingDuration>
+      <RemainingWork>PT313H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 0. Трудозатраты: 313 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>201</UID>
       <ID>1</ID>
-      <Name>Подготовить устав проекта: цель, границы, критерии приёмки и ограничения.</Name>
+      <Name>1 Управление проектом</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>1</WBS>
+      <OutlineNumber>1</OutlineNumber>
+      <OutlineLevel>1</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-19T08:00:00</Start>
+      <Finish>2026-12-14T11:00:00</Finish>
+      <Duration>PT243H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT95H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT243H0M0S</RemainingDuration>
+      <RemainingWork>PT95H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 1. Трудозатраты: 95 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>202</UID>
+      <ID>2</ID>
+      <Name>1.1 Запуск и планирование</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>1.1</WBS>
+      <OutlineNumber>1.1</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-19T08:00:00</Start>
+      <Finish>2026-11-17T10:45:00</Finish>
+      <Duration>PT128H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT33H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT128H45M0S</RemainingDuration>
+      <RemainingWork>PT33H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 1.1. Трудозатраты: 33 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>1</UID>
+      <ID>3</ID>
+      <Name>1.1.1 Подготовить устав проекта: цель, границы, критерии приёмки и ограничения.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.1.1</WBS>
-      <OutlineNumber>1</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.1.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-19T08:00:00</Start>
       <Finish>2026-10-20T10:45:00</Finish>
@@ -195,24 +276,17 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.1.1. Этап: Подготовка. Трудозатраты: 6 чел.-ч.</Notes>
-      <PredecessorLink>
-        <PredecessorUID>54</PredecessorUID>
-        <Type>1</Type>
-        <CrossProject>0</CrossProject>
-        <LinkLag>0</LinkLag>
-        <LagFormat>5</LagFormat>
-      </PredecessorLink>
+      <Notes>ИСР: 1.1.1. Трудозатраты: 6 чел.-ч.</Notes>
     </Task>
     <Task>
       <UID>2</UID>
-      <ID>2</ID>
-      <Name>Согласовать состав модулей, результаты и оценки задач ИСР.</Name>
+      <ID>4</ID>
+      <Name>1.1.2 Согласовать состав модулей, результаты и оценки задач ИСР.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.1.2</WBS>
-      <OutlineNumber>2</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.1.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-21T08:30:00</Start>
       <Finish>2026-10-22T08:15:00</Finish>
@@ -229,7 +303,7 @@
       <RemainingWork>PT12H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.1.2. Этап: Подготовка. Трудозатраты: 12 чел.-ч.</Notes>
+      <Notes>ИСР: 1.1.2. Трудозатраты: 12 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>4</PredecessorUID>
         <Type>1</Type>
@@ -240,13 +314,13 @@
     </Task>
     <Task>
       <UID>3</UID>
-      <ID>3</ID>
-      <Name>Составить зависимости задач, PERT-оценки и календарный план.</Name>
+      <ID>5</ID>
+      <Name>1.1.3 Составить зависимости задач, PERT-оценки и календарный план.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.1.3</WBS>
-      <OutlineNumber>3</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.1.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-12T08:30:00</Start>
       <Finish>2026-11-17T09:45:00</Finish>
@@ -263,7 +337,7 @@
       <RemainingWork>PT11H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.1.3. Этап: Подготовка. Трудозатраты: 11 чел.-ч.</Notes>
+      <Notes>ИСР: 1.1.3. Трудозатраты: 11 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>28</PredecessorUID>
         <Type>1</Type>
@@ -274,13 +348,13 @@
     </Task>
     <Task>
       <UID>4</UID>
-      <ID>4</ID>
-      <Name>Подтвердить распределение ролей и доступное время каждого участника.</Name>
+      <ID>6</ID>
+      <Name>1.1.4 Подтвердить распределение ролей и доступное время каждого участника.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.1.4</WBS>
-      <OutlineNumber>4</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.1.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-20T10:45:00</Start>
       <Finish>2026-10-21T08:30:00</Finish>
@@ -297,7 +371,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.1.4. Этап: Подготовка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 1.1.4. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>1</PredecessorUID>
         <Type>1</Type>
@@ -307,14 +381,75 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>55</UID>
+      <ID>7</ID>
+      <Name>1.1.5 План и требования утверждены</Name>
+      <Type>2</Type>
+      <IsNull>0</IsNull>
+      <WBS>1.1.5</WBS>
+      <OutlineNumber>1.1.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-11-17T10:45:00</Start>
+      <Finish>2026-11-17T10:45:00</Finish>
+      <Duration>PT0H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT0H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>1</Milestone>
+      <Summary>0</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>2</CalendarUID>
+      <Notes>ИСР: 1.1.5. Трудозатраты: 0 чел.-ч.</Notes>
+      <PredecessorLink>
+        <PredecessorUID>16</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>208</UID>
+      <ID>8</ID>
+      <Name>1.2 Оперативное управление в каждом спринте</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>1.2</WBS>
+      <OutlineNumber>1.2</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-22T10:15:00</Start>
+      <Finish>2026-12-10T15:00:00</Finish>
+      <Duration>PT213H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT52H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT213H45M0S</RemainingDuration>
+      <RemainingWork>PT52H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 1.2. Трудозатраты: 52 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>5</UID>
-      <ID>5</ID>
-      <Name>Проводить планирование, короткие встречи, обзор результата и ретроспективу.</Name>
+      <ID>9</ID>
+      <Name>1.2.1 Проводить планирование, короткие встречи, обзор результата и ретроспективу.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.1</WBS>
-      <OutlineNumber>5</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-26T09:45:00</Start>
       <Finish>2026-10-28T09:15:00</Finish>
@@ -331,7 +466,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.2.1. Этап: Управление. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.1. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>7</PredecessorUID>
         <Type>1</Type>
@@ -342,16 +477,16 @@
     </Task>
     <Task>
       <UID>6</UID>
-      <ID>6</ID>
-      <Name>Обновлять статус задач, фактическое время и блокеры в GitHub Issues/Projects.</Name>
+      <ID>10</ID>
+      <Name>1.2.2 Обновлять статус задач, фактическое время и блокеры в GitHub Issues/Projects.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.2</WBS>
-      <OutlineNumber>6</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-07T10:00:00</Start>
-      <Finish>2026-12-07T12:00:00</Finish>
+      <Start>2026-12-09T13:00:00</Start>
+      <Finish>2026-12-09T15:00:00</Finish>
       <Duration>PT2H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT8H0M0S</Work>
@@ -365,7 +500,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 1.2.2. Этап: Управление. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.2. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
         <Type>1</Type>
@@ -376,13 +511,13 @@
     </Task>
     <Task>
       <UID>7</UID>
-      <ID>7</ID>
-      <Name>Вести реестр рисков, оценивать вероятность и влияние.</Name>
+      <ID>11</ID>
+      <Name>1.2.3 Вести реестр рисков, оценивать вероятность и влияние.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.3</WBS>
-      <OutlineNumber>7</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-22T10:15:00</Start>
       <Finish>2026-10-26T09:45:00</Finish>
@@ -399,7 +534,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.2.3. Этап: Управление. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.3. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>15</PredecessorUID>
         <Type>1</Type>
@@ -410,13 +545,13 @@
     </Task>
     <Task>
       <UID>8</UID>
-      <ID>8</ID>
-      <Name>Сообщать о технических и командных рисках и предлагать меры.</Name>
+      <ID>12</ID>
+      <Name>1.2.4 Сообщать о технических и командных рисках и предлагать меры.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.4</WBS>
-      <OutlineNumber>8</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-23T09:45:00</Start>
       <Finish>2026-11-24T08:30:00</Finish>
@@ -433,7 +568,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.2.4. Этап: Управление. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.4. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>33</PredecessorUID>
         <Type>1</Type>
@@ -444,16 +579,16 @@
     </Task>
     <Task>
       <UID>9</UID>
-      <ID>9</ID>
-      <Name>Собирать плановые и фактические трудозатраты, рассчитывать EVM.</Name>
+      <ID>13</ID>
+      <Name>1.2.5 Собирать плановые и фактические трудозатраты, рассчитывать EVM.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.5</WBS>
-      <OutlineNumber>9</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-07T15:00:00</Start>
-      <Finish>2026-12-08T10:00:00</Finish>
+      <Start>2026-12-10T10:00:00</Start>
+      <Finish>2026-12-10T15:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -467,7 +602,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 1.2.5. Этап: Управление. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.5. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>10</PredecessorUID>
         <Type>1</Type>
@@ -478,16 +613,16 @@
     </Task>
     <Task>
       <UID>10</UID>
-      <ID>10</ID>
-      <Name>Подтверждать процент готовности задач и затраченное время для EVM.</Name>
+      <ID>14</ID>
+      <Name>1.2.6 Подтверждать процент готовности задач и затраченное время для EVM.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.6</WBS>
-      <OutlineNumber>10</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-07T13:00:00</Start>
-      <Finish>2026-12-07T15:00:00</Finish>
+      <Start>2026-12-10T08:00:00</Start>
+      <Finish>2026-12-10T10:00:00</Finish>
       <Duration>PT2H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT8H0M0S</Work>
@@ -501,7 +636,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 1.2.6. Этап: Управление. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.6. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>6</PredecessorUID>
         <Type>1</Type>
@@ -512,13 +647,13 @@
     </Task>
     <Task>
       <UID>11</UID>
-      <ID>11</ID>
-      <Name>Оформлять Change Request и анализировать влияние изменений.</Name>
+      <ID>15</ID>
+      <Name>1.2.7 Оформлять Change Request и анализировать влияние изменений.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.7</WBS>
-      <OutlineNumber>11</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.7</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-24T08:30:00</Start>
       <Finish>2026-11-25T09:15:00</Finish>
@@ -535,7 +670,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.2.7. Этап: Управление. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.7. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>8</PredecessorUID>
         <Type>1</Type>
@@ -546,13 +681,13 @@
     </Task>
     <Task>
       <UID>12</UID>
-      <ID>12</ID>
-      <Name>Рассматривать Change Request на командном совете и фиксировать решение.</Name>
+      <ID>16</ID>
+      <Name>1.2.8 Рассматривать Change Request на командном совете и фиксировать решение.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.2.8</WBS>
-      <OutlineNumber>12</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.2.8</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-25T09:15:00</Start>
       <Finish>2026-11-25T11:15:00</Finish>
@@ -569,7 +704,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 1.2.8. Этап: Управление. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 1.2.8. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>11</PredecessorUID>
         <Type>1</Type>
@@ -579,17 +714,44 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>217</UID>
+      <ID>17</ID>
+      <Name>1.3 Завершение</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>1.3</WBS>
+      <OutlineNumber>1.3</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-12-11T10:00:00</Start>
+      <Finish>2026-12-14T11:00:00</Finish>
+      <Duration>PT7H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT10H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT7H0M0S</RemainingDuration>
+      <RemainingWork>PT10H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 1.3. Трудозатраты: 10 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>13</UID>
-      <ID>13</ID>
-      <Name>Провести ретроспективу Start–Stop–Continue и записать Lessons Learned.</Name>
+      <ID>18</ID>
+      <Name>1.3.1 Провести ретроспективу Start–Stop–Continue и записать Lessons Learned.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.3.1</WBS>
-      <OutlineNumber>13</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.3.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-08T13:00:00</Start>
-      <Finish>2026-12-08T14:00:00</Finish>
+      <Start>2026-12-11T10:00:00</Start>
+      <Finish>2026-12-11T11:00:00</Finish>
       <Duration>PT1H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -603,7 +765,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 1.3.1. Этап: Завершение. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 1.3.1. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
         <Type>1</Type>
@@ -612,7 +774,7 @@
         <LagFormat>5</LagFormat>
       </PredecessorLink>
       <PredecessorLink>
-        <PredecessorUID>23</PredecessorUID>
+        <PredecessorUID>102</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -621,16 +783,16 @@
     </Task>
     <Task>
       <UID>14</UID>
-      <ID>14</ID>
-      <Name>Собрать артефакты и подготовить защиту проекта.</Name>
+      <ID>19</ID>
+      <Name>1.3.2 Собрать артефакты и подготовить защиту проекта.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>1.3.2</WBS>
-      <OutlineNumber>14</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>1.3.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-08T14:00:00</Start>
-      <Finish>2026-12-09T11:00:00</Finish>
+      <Start>2026-12-11T11:00:00</Start>
+      <Finish>2026-12-14T11:00:00</Finish>
       <Duration>PT6H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT6H0M0S</Work>
@@ -644,7 +806,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 1.3.2. Этап: Завершение. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 1.3.2. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>13</PredecessorUID>
         <Type>1</Type>
@@ -654,14 +816,117 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>56</UID>
+      <ID>20</ID>
+      <Name>1.3.3 Завершение проекта</Name>
+      <Type>2</Type>
+      <IsNull>0</IsNull>
+      <WBS>1.3.3</WBS>
+      <OutlineNumber>1.3.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-12-14T11:00:00</Start>
+      <Finish>2026-12-14T11:00:00</Finish>
+      <Duration>PT0H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT0H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>1</Milestone>
+      <Summary>0</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Deadline>2026-12-14T15:00:00</Deadline>
+      <Notes>ИСР: 1.3.3. Трудозатраты: 0 чел.-ч.</Notes>
+      <PredecessorLink>
+        <PredecessorUID>14</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+      <PredecessorLink>
+        <PredecessorUID>108</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+      <PredecessorLink>
+        <PredecessorUID>102</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>221</UID>
+      <ID>21</ID>
+      <Name>2 Организация инфраструктуры разработки и процессов DevOps</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>2</WBS>
+      <OutlineNumber>2</OutlineNumber>
+      <OutlineLevel>1</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-22T08:15:00</Start>
+      <Finish>2026-12-11T10:00:00</Finish>
+      <Duration>PT217H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT34H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT217H45M0S</RemainingDuration>
+      <RemainingWork>PT34H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 2. Трудозатраты: 34 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>222</UID>
+      <ID>22</ID>
+      <Name>2.1 Репозиторий и рабочее окружение</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>2.1</WBS>
+      <OutlineNumber>2.1</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-22T08:15:00</Start>
+      <Finish>2026-12-07T12:00:00</Finish>
+      <Duration>PT195H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT16H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT195H45M0S</RemainingDuration>
+      <RemainingWork>PT16H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 2.1. Трудозатраты: 16 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>15</UID>
-      <ID>15</ID>
-      <Name>Создать GitHub-репозиторий, выдать доступ участникам, добавить описание и README.</Name>
+      <ID>23</ID>
+      <Name>2.1.1 Создать GitHub-репозиторий, выдать доступ участникам, добавить описание и README.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.1.1</WBS>
-      <OutlineNumber>15</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.1.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-22T08:15:00</Start>
       <Finish>2026-10-22T10:15:00</Finish>
@@ -678,7 +943,7 @@
       <RemainingWork>PT2H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 2.1.1. Этап: Организация. Трудозатраты: 2 чел.-ч.</Notes>
+      <Notes>ИСР: 2.1.1. Трудозатраты: 2 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>2</PredecessorUID>
         <Type>1</Type>
@@ -689,13 +954,13 @@
     </Task>
     <Task>
       <UID>16</UID>
-      <ID>16</ID>
-      <Name>Согласовать Git-flow: main, develop, feature/*, release/* и hotfix/*.</Name>
+      <ID>24</ID>
+      <Name>2.1.2 Согласовать Git-flow: main, develop, feature/*, release/* и hotfix/*.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.1.2</WBS>
-      <OutlineNumber>16</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.1.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-17T09:45:00</Start>
       <Finish>2026-11-17T10:45:00</Finish>
@@ -712,7 +977,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 2.1.2. Этап: Организация. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 2.1.2. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>3</PredecessorUID>
         <Type>1</Type>
@@ -723,16 +988,16 @@
     </Task>
     <Task>
       <UID>17</UID>
-      <ID>17</ID>
-      <Name>Настроить правила защиты main/develop, обязательный PR и проверку CI.</Name>
+      <ID>25</ID>
+      <Name>2.1.3 Настроить правила защиты main/develop, обязательный PR и проверку CI.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.1.3</WBS>
-      <OutlineNumber>17</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.1.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-03T13:00:00</Start>
-      <Finish>2026-12-03T15:00:00</Finish>
+      <Start>2026-12-07T10:00:00</Start>
+      <Finish>2026-12-07T12:00:00</Finish>
       <Duration>PT2H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT2H0M0S</Work>
@@ -746,7 +1011,7 @@
       <RemainingWork>PT2H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.1.3. Этап: Реализация. Трудозатраты: 2 чел.-ч.</Notes>
+      <Notes>ИСР: 2.1.3. Трудозатраты: 2 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>20</PredecessorUID>
         <Type>1</Type>
@@ -757,13 +1022,13 @@
     </Task>
     <Task>
       <UID>18</UID>
-      <ID>18</ID>
-      <Name>После выбора стека описать запуск проекта и при необходимости добавить Docker Compose.</Name>
+      <ID>26</ID>
+      <Name>2.1.4 После выбора стека описать запуск проекта и при необходимости добавить Docker Compose.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.1.4</WBS>
-      <OutlineNumber>18</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.1.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-26T08:00:00</Start>
       <Finish>2026-11-26T12:00:00</Finish>
@@ -778,18 +1043,12 @@
       <ActualWork>PT0H0M0S</ActualWork>
       <RemainingDuration>PT4H0M0S</RemainingDuration>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <ConstraintType>0</ConstraintType>
+      <ConstraintType>4</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.1.4. Этап: Реализация. Трудозатраты: 4 чел.-ч.</Notes>
+      <ConstraintDate>2026-11-26T08:00:00</ConstraintDate>
+      <Notes>ИСР: 2.1.4. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>12</PredecessorUID>
-        <Type>1</Type>
-        <CrossProject>0</CrossProject>
-        <LinkLag>0</LinkLag>
-        <LagFormat>5</LagFormat>
-      </PredecessorLink>
-      <PredecessorLink>
-        <PredecessorUID>58</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -798,13 +1057,13 @@
     </Task>
     <Task>
       <UID>19</UID>
-      <ID>19</ID>
-      <Name>Подготовить воспроизводимые тестовые данные и отдельную тестовую среду.</Name>
+      <ID>27</ID>
+      <Name>2.1.5 Подготовить воспроизводимые тестовые данные и отдельную тестовую среду.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.1.5</WBS>
-      <OutlineNumber>19</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.1.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-19T09:15:00</Start>
       <Finish>2026-11-20T10:00:00</Finish>
@@ -821,7 +1080,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 2.1.5. Этап: Проверка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 2.1.5. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>46</PredecessorUID>
         <Type>1</Type>
@@ -831,17 +1090,78 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>58</UID>
+      <ID>28</ID>
+      <Name>2.1.6 Начало реализации</Name>
+      <Type>2</Type>
+      <IsNull>0</IsNull>
+      <WBS>2.1.6</WBS>
+      <OutlineNumber>2.1.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-11-26T12:00:00</Start>
+      <Finish>2026-11-26T12:00:00</Finish>
+      <Duration>PT0H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT0H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>1</Milestone>
+      <Summary>0</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 2.1.6. Трудозатраты: 0 чел.-ч.</Notes>
+      <PredecessorLink>
+        <PredecessorUID>18</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>229</UID>
+      <ID>29</ID>
+      <Name>2.2 Сборка, проверка и доставка</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>2.2</WBS>
+      <OutlineNumber>2.2</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-12-04T13:00:00</Start>
+      <Finish>2026-12-11T10:00:00</Finish>
+      <Duration>PT28H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT18H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT28H0M0S</RemainingDuration>
+      <RemainingWork>PT18H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 2.2. Трудозатраты: 18 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>20</UID>
-      <ID>20</ID>
-      <Name>Настроить сборку и линтер для выбранного стека в CI.</Name>
+      <ID>30</ID>
+      <Name>2.2.1 Настроить сборку и линтер для выбранного стека в CI.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.2.1</WBS>
-      <OutlineNumber>20</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.2.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-03T08:00:00</Start>
-      <Finish>2026-12-03T12:00:00</Finish>
+      <Start>2026-12-04T13:00:00</Start>
+      <Finish>2026-12-07T10:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -855,7 +1175,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.2.1. Этап: Реализация. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 2.2.1. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>49</PredecessorUID>
         <Type>1</Type>
@@ -866,16 +1186,16 @@
     </Task>
     <Task>
       <UID>21</UID>
-      <ID>21</ID>
-      <Name>Добавить запуск модульных и интеграционных тестов на PR.</Name>
+      <ID>31</ID>
+      <Name>2.2.2 Добавить запуск модульных и интеграционных тестов на PR.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.2.2</WBS>
-      <OutlineNumber>21</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.2.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-04T15:00:00</Start>
-      <Finish>2026-12-07T10:00:00</Finish>
+      <Start>2026-12-09T08:00:00</Start>
+      <Finish>2026-12-09T12:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT8H0M0S</Work>
@@ -889,7 +1209,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.2.2. Этап: Реализация. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 2.2.2. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>17</PredecessorUID>
         <Type>1</Type>
@@ -907,16 +1227,16 @@
     </Task>
     <Task>
       <UID>22</UID>
-      <ID>22</ID>
-      <Name>Определить тестовый хостинг и автоматизировать CD после его выбора.</Name>
+      <ID>32</ID>
+      <Name>2.2.3 Определить тестовый хостинг и автоматизировать CD после его выбора.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.2.3</WBS>
-      <OutlineNumber>22</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.2.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-07T15:00:00</Start>
-      <Finish>2026-12-08T10:00:00</Finish>
+      <Start>2026-12-10T10:00:00</Start>
+      <Finish>2026-12-10T15:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -930,7 +1250,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.2.3. Этап: Реализация. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 2.2.3. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>10</PredecessorUID>
         <Type>1</Type>
@@ -941,16 +1261,16 @@
     </Task>
     <Task>
       <UID>23</UID>
-      <ID>23</ID>
-      <Name>Проверять доступность тестового стенда и фиксировать сбои.</Name>
+      <ID>33</ID>
+      <Name>2.2.4 Проверять доступность тестового стенда и фиксировать сбои.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>2.2.4</WBS>
-      <OutlineNumber>23</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>2.2.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-08T10:00:00</Start>
-      <Finish>2026-12-08T12:00:00</Finish>
+      <Start>2026-12-11T08:00:00</Start>
+      <Finish>2026-12-11T10:00:00</Finish>
       <Duration>PT2H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT2H0M0S</Work>
@@ -964,9 +1284,9 @@
       <RemainingWork>PT2H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 2.2.4. Этап: Проверка. Трудозатраты: 2 чел.-ч.</Notes>
+      <Notes>ИСР: 2.2.4. Трудозатраты: 2 чел.-ч.</Notes>
       <PredecessorLink>
-        <PredecessorUID>22</PredecessorUID>
+        <PredecessorUID>108</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -974,14 +1294,102 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>102</UID>
+      <ID>34</ID>
+      <Name>2.2.5 Проверки завершены</Name>
+      <Type>2</Type>
+      <IsNull>0</IsNull>
+      <WBS>2.2.5</WBS>
+      <OutlineNumber>2.2.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-12-11T10:00:00</Start>
+      <Finish>2026-12-11T10:00:00</Finish>
+      <Duration>PT0H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT0H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>1</Milestone>
+      <Summary>0</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 2.2.5. Трудозатраты: 0 чел.-ч.</Notes>
+      <PredecessorLink>
+        <PredecessorUID>23</PredecessorUID>
+        <Type>1</Type>
+        <CrossProject>0</CrossProject>
+        <LinkLag>0</LinkLag>
+        <LagFormat>5</LagFormat>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>235</UID>
+      <ID>35</ID>
+      <Name>3 Аналитика и дизайн продукта</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>3</WBS>
+      <OutlineNumber>3</OutlineNumber>
+      <OutlineLevel>1</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-22T08:15:00</Start>
+      <Finish>2026-11-12T08:30:00</Finish>
+      <Duration>PT90H15M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT38H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT90H15M0S</RemainingDuration>
+      <RemainingWork>PT38H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 3. Трудозатраты: 38 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>236</UID>
+      <ID>36</ID>
+      <Name>3.1 Требования и критерии</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>3.1</WBS>
+      <OutlineNumber>3.1</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-22T08:15:00</Start>
+      <Finish>2026-11-10T09:00:00</Finish>
+      <Duration>PT78H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT19H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT78H45M0S</RemainingDuration>
+      <RemainingWork>PT19H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 3.1. Трудозатраты: 19 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>24</UID>
-      <ID>24</ID>
-      <Name>Описать сценарии ввода ингредиентов, поиска и просмотра рецепта как User Stories.</Name>
+      <ID>37</ID>
+      <Name>3.1.1 Описать сценарии ввода ингредиентов, поиска и просмотра рецепта как User Stories.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>3.1.1</WBS>
-      <OutlineNumber>24</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>3.1.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-22T08:15:00</Start>
       <Finish>2026-10-26T09:45:00</Finish>
@@ -998,7 +1406,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 3.1.1. Этап: Подготовка. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 3.1.1. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>2</PredecessorUID>
         <Type>1</Type>
@@ -1009,13 +1417,13 @@
     </Task>
     <Task>
       <UID>25</UID>
-      <ID>25</ID>
-      <Name>Согласовать критерии приёмки, Definition of Done и граничные случаи.</Name>
+      <ID>38</ID>
+      <Name>3.1.2 Согласовать критерии приёмки, Definition of Done и граничные случаи.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>3.1.2</WBS>
-      <OutlineNumber>25</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>3.1.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-06T10:30:00</Start>
       <Finish>2026-11-10T09:00:00</Finish>
@@ -1032,7 +1440,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 3.1.2. Этап: Подготовка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 3.1.2. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>41</PredecessorUID>
         <Type>1</Type>
@@ -1043,13 +1451,13 @@
     </Task>
     <Task>
       <UID>26</UID>
-      <ID>26</ID>
-      <Name>Определить правила сопоставления ингредиентов, единиц и замен.</Name>
+      <ID>39</ID>
+      <Name>3.1.3 Определить правила сопоставления ингредиентов, единиц и замен.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>3.1.3</WBS>
-      <OutlineNumber>26</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>3.1.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-26T09:45:00</Start>
       <Finish>2026-10-28T09:15:00</Finish>
@@ -1066,7 +1474,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 3.1.3. Этап: Подготовка. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 3.1.3. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>24</PredecessorUID>
         <Type>1</Type>
@@ -1076,14 +1484,41 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>240</UID>
+      <ID>40</ID>
+      <Name>3.2 Интерфейс</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>3.2</WBS>
+      <OutlineNumber>3.2</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-29T10:00:00</Start>
+      <Finish>2026-11-12T08:30:00</Finish>
+      <Duration>PT58H30M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT19H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT58H30M0S</RemainingDuration>
+      <RemainingWork>PT19H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 3.2. Трудозатраты: 19 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>27</UID>
-      <ID>27</ID>
-      <Name>Подготовить макеты ввода продуктов, выдачи и карточки рецепта.</Name>
+      <ID>41</ID>
+      <Name>3.2.1 Подготовить макеты ввода продуктов, выдачи и карточки рецепта.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>3.2.1</WBS>
-      <OutlineNumber>27</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>3.2.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-29T10:00:00</Start>
       <Finish>2026-11-03T11:15:00</Finish>
@@ -1100,7 +1535,7 @@
       <RemainingWork>PT11H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 3.2.1. Этап: Подготовка. Трудозатраты: 11 чел.-ч.</Notes>
+      <Notes>ИСР: 3.2.1. Трудозатраты: 11 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>29</PredecessorUID>
         <Type>1</Type>
@@ -1111,13 +1546,13 @@
     </Task>
     <Task>
       <UID>28</UID>
-      <ID>28</ID>
-      <Name>Проверить макеты, доступность и техническую реализуемость.</Name>
+      <ID>42</ID>
+      <Name>3.2.2 Проверить макеты, доступность и техническую реализуемость.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>3.2.2</WBS>
-      <OutlineNumber>28</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>3.2.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-11T09:45:00</Start>
       <Finish>2026-11-12T08:30:00</Finish>
@@ -1134,7 +1569,7 @@
       <RemainingWork>PT8H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 3.2.2. Этап: Подготовка. Трудозатраты: 8 чел.-ч.</Notes>
+      <Notes>ИСР: 3.2.2. Трудозатраты: 8 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>5</PredecessorUID>
         <Type>1</Type>
@@ -1158,14 +1593,68 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>243</UID>
+      <ID>43</ID>
+      <Name>4 Техническая разработка по функциональным модулям</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>4</WBS>
+      <OutlineNumber>4</OutlineNumber>
+      <OutlineLevel>1</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-28T09:15:00</Start>
+      <Finish>2026-12-10T15:00:00</Finish>
+      <Duration>PT190H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT146H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT190H45M0S</RemainingDuration>
+      <RemainingWork>PT146H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 4. Трудозатраты: 146 чел.-ч.</Notes>
+    </Task>
+    <Task>
+      <UID>244</UID>
+      <ID>44</ID>
+      <Name>4.1 Ввод ингредиентов и кухонный список</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>4.1</WBS>
+      <OutlineNumber>4.1</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-10-28T09:15:00</Start>
+      <Finish>2026-12-02T14:00:00</Finish>
+      <Duration>PT153H45M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT33H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT153H45M0S</RemainingDuration>
+      <RemainingWork>PT33H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 4.1. Трудозатраты: 33 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>29</UID>
-      <ID>29</ID>
-      <Name>Описать добавление, удаление, количество и нормализацию названий продуктов.</Name>
+      <ID>45</ID>
+      <Name>4.1.1 Описать добавление, удаление, количество и нормализацию названий продуктов.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.1</WBS>
-      <OutlineNumber>29</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-28T09:15:00</Start>
       <Finish>2026-10-29T10:00:00</Finish>
@@ -1182,7 +1671,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.1.1. Этап: Подготовка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.1. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>26</PredecessorUID>
         <Type>1</Type>
@@ -1193,13 +1682,13 @@
     </Task>
     <Task>
       <UID>30</UID>
-      <ID>30</ID>
-      <Name>Определить формат ингредиента и контракт передачи списка для поиска.</Name>
+      <ID>46</ID>
+      <Name>4.1.2 Определить формат ингредиента и контракт передачи списка для поиска.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.2</WBS>
-      <OutlineNumber>30</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-10-29T10:00:00</Start>
       <Finish>2026-11-02T08:30:00</Finish>
@@ -1216,7 +1705,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.1.2. Этап: Подготовка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.2. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>29</PredecessorUID>
         <Type>1</Type>
@@ -1227,16 +1716,16 @@
     </Task>
     <Task>
       <UID>31</UID>
-      <ID>31</ID>
-      <Name>Сверстать поле ввода и список выбранных ингредиентов по макету.</Name>
+      <ID>47</ID>
+      <Name>4.1.3 Сверстать поле ввода и список выбранных ингредиентов по макету.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.3</WBS>
-      <OutlineNumber>31</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-26T13:00:00</Start>
-      <Finish>2026-11-27T16:00:00</Finish>
+      <Finish>2026-11-30T11:00:00</Finish>
       <Duration>PT11H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT11H0M0S</Work>
@@ -1250,9 +1739,9 @@
       <RemainingWork>PT11H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.1.3. Этап: Реализация. Трудозатраты: 11 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.3. Трудозатраты: 11 чел.-ч.</Notes>
       <PredecessorLink>
-        <PredecessorUID>57</PredecessorUID>
+        <PredecessorUID>58</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -1261,16 +1750,16 @@
     </Task>
     <Task>
       <UID>32</UID>
-      <ID>32</ID>
-      <Name>Связать ввод с поисковым запросом, обработать пустое и ошибочное состояние.</Name>
+      <ID>48</ID>
+      <Name>4.1.4 Связать ввод с поисковым запросом, обработать пустое и ошибочное состояние.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.4</WBS>
-      <OutlineNumber>32</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-11-30T11:00:00</Start>
-      <Finish>2026-12-01T09:00:00</Finish>
+      <Start>2026-12-01T09:00:00</Start>
+      <Finish>2026-12-02T09:00:00</Finish>
       <Duration>PT6H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT6H0M0S</Work>
@@ -1284,7 +1773,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.1.4. Этап: Реализация. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.4. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>31</PredecessorUID>
         <Type>1</Type>
@@ -1309,13 +1798,13 @@
     </Task>
     <Task>
       <UID>33</UID>
-      <ID>33</ID>
-      <Name>Подготовить позитивные и негативные тест-кейсы параллельно с разработкой.</Name>
+      <ID>49</ID>
+      <Name>4.1.5 Подготовить позитивные и негативные тест-кейсы параллельно с разработкой.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.5</WBS>
-      <OutlineNumber>33</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-20T10:00:00</Start>
       <Finish>2026-11-23T09:45:00</Finish>
@@ -1332,7 +1821,7 @@
       <RemainingWork>PT3H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.1.5. Этап: Проверка. Трудозатраты: 3 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.5. Трудозатраты: 3 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>19</PredecessorUID>
         <Type>1</Type>
@@ -1343,16 +1832,16 @@
     </Task>
     <Task>
       <UID>34</UID>
-      <ID>34</ID>
-      <Name>Проверить модуль, завести баги в GitHub Issues и подтвердить исправления.</Name>
+      <ID>50</ID>
+      <Name>4.1.6 Проверить модуль, завести баги в GitHub Issues и подтвердить исправления.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.1.6</WBS>
-      <OutlineNumber>34</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.1.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-01T09:00:00</Start>
-      <Finish>2026-12-01T14:00:00</Finish>
+      <Start>2026-12-02T09:00:00</Start>
+      <Finish>2026-12-02T14:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -1366,7 +1855,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.1.6. Этап: Проверка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.1.6. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>32</PredecessorUID>
         <Type>1</Type>
@@ -1376,14 +1865,41 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>251</UID>
+      <ID>51</ID>
+      <Name>4.2 Каталог рецептов и данные</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>4.2</WBS>
+      <OutlineNumber>4.2</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-11-04T08:00:00</Start>
+      <Finish>2026-12-04T12:00:00</Finish>
+      <Duration>PT136H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT36H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT136H0M0S</RemainingDuration>
+      <RemainingWork>PT36H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 4.2. Трудозатраты: 36 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>35</UID>
-      <ID>35</ID>
-      <Name>Определить обязательные поля рецепта и критерии качества данных.</Name>
+      <ID>52</ID>
+      <Name>4.2.1 Определить обязательные поля рецепта и критерии качества данных.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.1</WBS>
-      <OutlineNumber>35</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-04T08:00:00</Start>
       <Finish>2026-11-05T08:45:00</Finish>
@@ -1400,7 +1916,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.2.1. Этап: Подготовка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.1. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>27</PredecessorUID>
         <Type>1</Type>
@@ -1411,13 +1927,13 @@
     </Task>
     <Task>
       <UID>36</UID>
-      <ID>36</ID>
-      <Name>Подготовить модель рецепта, ингредиентов, количества и шагов приготовления.</Name>
+      <ID>53</ID>
+      <Name>4.2.2 Подготовить модель рецепта, ингредиентов, количества и шагов приготовления.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.2</WBS>
-      <OutlineNumber>36</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-05T08:45:00</Start>
       <Finish>2026-11-09T08:15:00</Finish>
@@ -1434,7 +1950,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.2.2. Этап: Подготовка. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.2. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>30</PredecessorUID>
         <Type>1</Type>
@@ -1452,16 +1968,16 @@
     </Task>
     <Task>
       <UID>37</UID>
-      <ID>37</ID>
-      <Name>Реализовать получение рецептов и подготовить небольшую проверяемую выборку.</Name>
+      <ID>54</ID>
+      <Name>4.2.3 Реализовать получение рецептов и подготовить небольшую проверяемую выборку.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.3</WBS>
-      <OutlineNumber>37</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-26T13:00:00</Start>
-      <Finish>2026-11-27T16:00:00</Finish>
+      <Finish>2026-11-30T11:00:00</Finish>
       <Duration>PT11H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT11H0M0S</Work>
@@ -1475,7 +1991,7 @@
       <RemainingWork>PT11H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.2.3. Этап: Реализация. Трудозатраты: 11 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.3. Трудозатраты: 11 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>18</PredecessorUID>
         <Type>1</Type>
@@ -1486,16 +2002,16 @@
     </Task>
     <Task>
       <UID>38</UID>
-      <ID>38</ID>
-      <Name>Сверстать карточку рецепта и состояния загрузки по макету.</Name>
+      <ID>55</ID>
+      <Name>4.2.4 Сверстать карточку рецепта и состояния загрузки по макету.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.4</WBS>
-      <OutlineNumber>38</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-01T09:00:00</Start>
-      <Finish>2026-12-01T16:00:00</Finish>
+      <Start>2026-12-02T09:00:00</Start>
+      <Finish>2026-12-03T09:00:00</Finish>
       <Duration>PT6H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT6H0M0S</Work>
@@ -1509,7 +2025,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.2.4. Этап: Реализация. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.4. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>32</PredecessorUID>
         <Type>1</Type>
@@ -1520,16 +2036,16 @@
     </Task>
     <Task>
       <UID>39</UID>
-      <ID>39</ID>
-      <Name>Интегрировать карточку с источником данных по согласованному контракту.</Name>
+      <ID>56</ID>
+      <Name>4.2.5 Интегрировать карточку с источником данных по согласованному контракту.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.5</WBS>
-      <OutlineNumber>39</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-01T16:00:00</Start>
-      <Finish>2026-12-02T11:00:00</Finish>
+      <Start>2026-12-03T09:00:00</Start>
+      <Finish>2026-12-03T14:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -1543,7 +2059,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.2.5. Этап: Реализация. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.5. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>38</PredecessorUID>
         <Type>1</Type>
@@ -1554,16 +2070,16 @@
     </Task>
     <Task>
       <UID>40</UID>
-      <ID>40</ID>
-      <Name>Составить тесты неполных данных и выполнить проверку с баг-репортами.</Name>
+      <ID>57</ID>
+      <Name>4.2.6 Составить тесты неполных данных и выполнить проверку с баг-репортами.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.2.6</WBS>
-      <OutlineNumber>40</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.2.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-02T11:00:00</Start>
-      <Finish>2026-12-02T17:00:00</Finish>
+      <Start>2026-12-03T14:00:00</Start>
+      <Finish>2026-12-04T12:00:00</Finish>
       <Duration>PT5H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT5H0M0S</Work>
@@ -1577,7 +2093,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.2.6. Этап: Проверка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 4.2.6. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>34</PredecessorUID>
         <Type>1</Type>
@@ -1594,14 +2110,41 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>258</UID>
+      <ID>58</ID>
+      <Name>4.3 Подбор и ранжирование по имеющимся ингредиентам</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>4.3</WBS>
+      <OutlineNumber>4.3</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-11-05T08:45:00</Start>
+      <Finish>2026-12-07T12:00:00</Finish>
+      <Duration>PT135H15M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT45H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT135H15M0S</RemainingDuration>
+      <RemainingWork>PT45H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 4.3. Трудозатраты: 45 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>41</UID>
-      <ID>41</ID>
-      <Name>Зафиксировать правила «можно приготовить» и «не хватает продуктов».</Name>
+      <ID>59</ID>
+      <Name>4.3.1 Зафиксировать правила «можно приготовить» и «не хватает продуктов».</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.1</WBS>
-      <OutlineNumber>41</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-05T08:45:00</Start>
       <Finish>2026-11-06T10:30:00</Finish>
@@ -1618,7 +2161,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.3.1. Этап: Подготовка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.1. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>35</PredecessorUID>
         <Type>1</Type>
@@ -1629,16 +2172,16 @@
     </Task>
     <Task>
       <UID>42</UID>
-      <ID>42</ID>
-      <Name>Реализовать сопоставление набора пользователя с составом рецептов.</Name>
+      <ID>60</ID>
+      <Name>4.3.2 Реализовать сопоставление набора пользователя с составом рецептов.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.2</WBS>
-      <OutlineNumber>42</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-11-27T16:00:00</Start>
-      <Finish>2026-12-01T10:00:00</Finish>
+      <Start>2026-11-30T11:00:00</Start>
+      <Finish>2026-12-02T10:00:00</Finish>
       <Duration>PT11H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT11H0M0S</Work>
@@ -1652,7 +2195,7 @@
       <RemainingWork>PT11H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.3.2. Этап: Реализация. Трудозатраты: 11 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.2. Трудозатраты: 11 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>37</PredecessorUID>
         <Type>1</Type>
@@ -1663,16 +2206,16 @@
     </Task>
     <Task>
       <UID>43</UID>
-      <ID>43</ID>
-      <Name>Добавить сортировку по числу недостающих продуктов и явный результат совпадения.</Name>
+      <ID>61</ID>
+      <Name>4.3.3 Добавить сортировку по числу недостающих продуктов и явный результат совпадения.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.3</WBS>
-      <OutlineNumber>43</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-01T10:00:00</Start>
-      <Finish>2026-12-02T09:00:00</Finish>
+      <Start>2026-12-02T10:00:00</Start>
+      <Finish>2026-12-03T11:00:00</Finish>
       <Duration>PT7H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT7H0M0S</Work>
@@ -1686,7 +2229,7 @@
       <RemainingWork>PT7H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.3.3. Этап: Реализация. Трудозатраты: 7 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.3. Трудозатраты: 7 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>42</PredecessorUID>
         <Type>1</Type>
@@ -1697,16 +2240,16 @@
     </Task>
     <Task>
       <UID>44</UID>
-      <ID>44</ID>
-      <Name>Сверстать выдачу и обозначения доступных/недостающих ингредиентов.</Name>
+      <ID>62</ID>
+      <Name>4.3.4 Сверстать выдачу и обозначения доступных/недостающих ингредиентов.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.4</WBS>
-      <OutlineNumber>44</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-26T13:00:00</Start>
-      <Finish>2026-11-27T10:00:00</Finish>
+      <Finish>2026-11-27T12:00:00</Finish>
       <Duration>PT6H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT6H0M0S</Work>
@@ -1720,9 +2263,9 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.3.4. Этап: Реализация. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.4. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
-        <PredecessorUID>57</PredecessorUID>
+        <PredecessorUID>58</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -1731,16 +2274,16 @@
     </Task>
     <Task>
       <UID>45</UID>
-      <ID>45</ID>
-      <Name>Интегрировать выдачу с поиском, показать отсутствие результатов и ошибки.</Name>
+      <ID>63</ID>
+      <Name>4.3.5 Интегрировать выдачу с поиском, показать отсутствие результатов и ошибки.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.5</WBS>
-      <OutlineNumber>45</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-02T11:00:00</Start>
-      <Finish>2026-12-03T09:00:00</Finish>
+      <Start>2026-12-03T14:00:00</Start>
+      <Finish>2026-12-04T14:00:00</Finish>
       <Duration>PT6H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT6H0M0S</Work>
@@ -1754,7 +2297,7 @@
       <RemainingWork>PT6H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.3.5. Этап: Реализация. Трудозатраты: 6 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.5. Трудозатраты: 6 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>39</PredecessorUID>
         <Type>1</Type>
@@ -1772,13 +2315,13 @@
     </Task>
     <Task>
       <UID>46</UID>
-      <ID>46</ID>
-      <Name>Подготовить тесты совпадений, количества, дублей и пустого ввода.</Name>
+      <ID>64</ID>
+      <Name>4.3.6 Подготовить тесты совпадений, количества, дублей и пустого ввода.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.6</WBS>
-      <OutlineNumber>46</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-17T10:45:00</Start>
       <Finish>2026-11-19T09:15:00</Finish>
@@ -1795,7 +2338,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.3.6. Этап: Проверка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.6. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>55</PredecessorUID>
         <Type>1</Type>
@@ -1806,16 +2349,16 @@
     </Task>
     <Task>
       <UID>47</UID>
-      <ID>47</ID>
-      <Name>Проверить ранжирование, завести баги и подтвердить исправления.</Name>
+      <ID>65</ID>
+      <Name>4.3.7 Проверить ранжирование, завести баги и подтвердить исправления.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.3.7</WBS>
-      <OutlineNumber>47</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.3.7</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-03T09:00:00</Start>
-      <Finish>2026-12-03T15:00:00</Finish>
+      <Start>2026-12-04T14:00:00</Start>
+      <Finish>2026-12-07T12:00:00</Finish>
       <Duration>PT5H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT5H0M0S</Work>
@@ -1829,7 +2372,7 @@
       <RemainingWork>PT5H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.3.7. Этап: Проверка. Трудозатраты: 5 чел.-ч.</Notes>
+      <Notes>ИСР: 4.3.7. Трудозатраты: 5 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>40</PredecessorUID>
         <Type>1</Type>
@@ -1846,14 +2389,41 @@
       </PredecessorLink>
     </Task>
     <Task>
+      <UID>266</UID>
+      <ID>66</ID>
+      <Name>4.4 Страница рецепта и список недостающих продуктов</Name>
+      <Type>1</Type>
+      <IsNull>0</IsNull>
+      <WBS>4.4</WBS>
+      <OutlineNumber>4.4</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
+      <Priority>500</Priority>
+      <Start>2026-11-10T09:00:00</Start>
+      <Finish>2026-12-08T15:00:00</Finish>
+      <Duration>PT125H0M0S</Duration>
+      <DurationFormat>5</DurationFormat>
+      <Work>PT32H0M0S</Work>
+      <EffortDriven>0</EffortDriven>
+      <Milestone>0</Milestone>
+      <Summary>1</Summary>
+      <PercentComplete>0</PercentComplete>
+      <PercentWorkComplete>0</PercentWorkComplete>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingDuration>PT125H0M0S</RemainingDuration>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <ConstraintType>0</ConstraintType>
+      <CalendarUID>1</CalendarUID>
+      <Notes>ИСР: 4.4. Трудозатраты: 32 чел.-ч.</Notes>
+    </Task>
+    <Task>
       <UID>48</UID>
-      <ID>48</ID>
-      <Name>Описать сценарий просмотра рецепта и расчёт недостающих продуктов.</Name>
+      <ID>67</ID>
+      <Name>4.4.1 Описать сценарий просмотра рецепта и расчёт недостающих продуктов.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.1</WBS>
-      <OutlineNumber>48</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.1</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
       <Start>2026-11-10T09:00:00</Start>
       <Finish>2026-11-11T09:45:00</Finish>
@@ -1870,7 +2440,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: 4.4.1. Этап: Подготовка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.1. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>25</PredecessorUID>
         <Type>1</Type>
@@ -1881,16 +2451,16 @@
     </Task>
     <Task>
       <UID>49</UID>
-      <ID>49</ID>
-      <Name>Вернуть состав, шаги и недостающие ингредиенты в согласованном формате.</Name>
+      <ID>68</ID>
+      <Name>4.4.2 Вернуть состав, шаги и недостающие ингредиенты в согласованном формате.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.2</WBS>
-      <OutlineNumber>49</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.2</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-02T09:00:00</Start>
-      <Finish>2026-12-02T17:00:00</Finish>
+      <Start>2026-12-03T11:00:00</Start>
+      <Finish>2026-12-04T12:00:00</Finish>
       <Duration>PT7H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT7H0M0S</Work>
@@ -1904,7 +2474,7 @@
       <RemainingWork>PT7H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.4.2. Этап: Реализация. Трудозатраты: 7 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.2. Трудозатраты: 7 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>43</PredecessorUID>
         <Type>1</Type>
@@ -1915,16 +2485,16 @@
     </Task>
     <Task>
       <UID>50</UID>
-      <ID>50</ID>
-      <Name>Сверстать страницу рецепта с шагами и перечнем недостающих продуктов.</Name>
+      <ID>69</ID>
+      <Name>4.4.3 Сверстать страницу рецепта с шагами и перечнем недостающих продуктов.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.3</WBS>
-      <OutlineNumber>50</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.3</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-11-27T10:00:00</Start>
-      <Finish>2026-11-30T11:00:00</Finish>
+      <Start>2026-11-27T13:00:00</Start>
+      <Finish>2026-12-01T09:00:00</Finish>
       <Duration>PT9H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT9H0M0S</Work>
@@ -1938,7 +2508,7 @@
       <RemainingWork>PT9H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.4.3. Этап: Реализация. Трудозатраты: 9 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.3. Трудозатраты: 9 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>44</PredecessorUID>
         <Type>1</Type>
@@ -1949,16 +2519,16 @@
     </Task>
     <Task>
       <UID>51</UID>
-      <ID>51</ID>
-      <Name>Интегрировать страницу с данными и переходом из выдачи.</Name>
+      <ID>70</ID>
+      <Name>4.4.4 Интегрировать страницу с данными и переходом из выдачи.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.4</WBS>
-      <OutlineNumber>51</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.4</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-03T09:00:00</Start>
-      <Finish>2026-12-03T14:00:00</Finish>
+      <Start>2026-12-04T14:00:00</Start>
+      <Finish>2026-12-07T11:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -1972,7 +2542,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.4.4. Этап: Реализация. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.4. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>45</PredecessorUID>
         <Type>1</Type>
@@ -1990,16 +2560,16 @@
     </Task>
     <Task>
       <UID>52</UID>
-      <ID>52</ID>
-      <Name>Подготовить тесты и проверить навигацию, полноту данных и крайние случаи.</Name>
+      <ID>71</ID>
+      <Name>4.4.5 Подготовить тесты и проверить навигацию, полноту данных и крайние случаи.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.5</WBS>
-      <OutlineNumber>52</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.5</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-03T15:00:00</Start>
-      <Finish>2026-12-04T10:00:00</Finish>
+      <Start>2026-12-07T13:00:00</Start>
+      <Finish>2026-12-08T10:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -2013,7 +2583,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.4.5. Этап: Проверка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.5. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>47</PredecessorUID>
         <Type>1</Type>
@@ -2031,16 +2601,16 @@
     </Task>
     <Task>
       <UID>53</UID>
-      <ID>53</ID>
-      <Name>Оформить дефекты и повторно проверить исправленные сценарии.</Name>
+      <ID>72</ID>
+      <Name>4.4.6 Оформить дефекты и повторно проверить исправленные сценарии.</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
       <WBS>4.4.6</WBS>
-      <OutlineNumber>53</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <OutlineNumber>4.4.6</OutlineNumber>
+      <OutlineLevel>3</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-12-04T10:00:00</Start>
-      <Finish>2026-12-04T15:00:00</Finish>
+      <Start>2026-12-08T10:00:00</Start>
+      <Finish>2026-12-08T15:00:00</Finish>
       <Duration>PT4H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT4H0M0S</Work>
@@ -2054,7 +2624,7 @@
       <RemainingWork>PT4H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: 4.4.6. Этап: Проверка. Трудозатраты: 4 чел.-ч.</Notes>
+      <Notes>ИСР: 4.4.6. Трудозатраты: 4 чел.-ч.</Notes>
       <PredecessorLink>
         <PredecessorUID>52</PredecessorUID>
         <Type>1</Type>
@@ -2064,78 +2634,17 @@
       </PredecessorLink>
     </Task>
     <Task>
-      <UID>54</UID>
-      <ID>54</ID>
-      <Name>Начало проекта</Name>
+      <UID>108</UID>
+      <ID>73</ID>
+      <Name>4.5 Разработка завершена</Name>
       <Type>2</Type>
       <IsNull>0</IsNull>
-      <WBS>START</WBS>
-      <OutlineNumber>54</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
+      <WBS>4.5</WBS>
+      <OutlineNumber>4.5</OutlineNumber>
+      <OutlineLevel>2</OutlineLevel>
       <Priority>500</Priority>
-      <Start>2026-10-19T08:00:00</Start>
-      <Finish>2026-10-19T08:00:00</Finish>
-      <Duration>PT0H0M0S</Duration>
-      <DurationFormat>5</DurationFormat>
-      <Work>PT0H0M0S</Work>
-      <EffortDriven>0</EffortDriven>
-      <Milestone>1</Milestone>
-      <Summary>0</Summary>
-      <PercentComplete>0</PercentComplete>
-      <PercentWorkComplete>0</PercentWorkComplete>
-      <ActualWork>PT0H0M0S</ActualWork>
-      <RemainingDuration>PT0H0M0S</RemainingDuration>
-      <RemainingWork>PT0H0M0S</RemainingWork>
-      <ConstraintType>0</ConstraintType>
-      <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: START. Этап: Веха. Трудозатраты: 0 чел.-ч.</Notes>
-    </Task>
-    <Task>
-      <UID>55</UID>
-      <ID>55</ID>
-      <Name>План и требования утверждены</Name>
-      <Type>2</Type>
-      <IsNull>0</IsNull>
-      <WBS>PLAN</WBS>
-      <OutlineNumber>55</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
-      <Priority>500</Priority>
-      <Start>2026-11-17T10:45:00</Start>
-      <Finish>2026-11-17T10:45:00</Finish>
-      <Duration>PT0H0M0S</Duration>
-      <DurationFormat>5</DurationFormat>
-      <Work>PT0H0M0S</Work>
-      <EffortDriven>0</EffortDriven>
-      <Milestone>1</Milestone>
-      <Summary>0</Summary>
-      <PercentComplete>0</PercentComplete>
-      <PercentWorkComplete>0</PercentWorkComplete>
-      <ActualWork>PT0H0M0S</ActualWork>
-      <RemainingDuration>PT0H0M0S</RemainingDuration>
-      <RemainingWork>PT0H0M0S</RemainingWork>
-      <ConstraintType>0</ConstraintType>
-      <CalendarUID>2</CalendarUID>
-      <Notes>ИСР: PLAN. Этап: Веха. Трудозатраты: 0 чел.-ч.</Notes>
-      <PredecessorLink>
-        <PredecessorUID>16</PredecessorUID>
-        <Type>1</Type>
-        <CrossProject>0</CrossProject>
-        <LinkLag>0</LinkLag>
-        <LagFormat>5</LagFormat>
-      </PredecessorLink>
-    </Task>
-    <Task>
-      <UID>56</UID>
-      <ID>56</ID>
-      <Name>Завершение проекта</Name>
-      <Type>2</Type>
-      <IsNull>0</IsNull>
-      <WBS>END</WBS>
-      <OutlineNumber>56</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
-      <Priority>500</Priority>
-      <Start>2026-12-09T11:00:00</Start>
-      <Finish>2026-12-09T11:00:00</Finish>
+      <Start>2026-12-10T15:00:00</Start>
+      <Finish>2026-12-10T15:00:00</Finish>
       <Duration>PT0H0M0S</Duration>
       <DurationFormat>5</DurationFormat>
       <Work>PT0H0M0S</Work>
@@ -2149,79 +2658,9 @@
       <RemainingWork>PT0H0M0S</RemainingWork>
       <ConstraintType>0</ConstraintType>
       <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: END. Этап: Веха. Трудозатраты: 0 чел.-ч.</Notes>
-      <Deadline>2026-12-15T17:00:00</Deadline>
+      <Notes>ИСР: 4.5. Трудозатраты: 0 чел.-ч.</Notes>
       <PredecessorLink>
-        <PredecessorUID>14</PredecessorUID>
-        <Type>1</Type>
-        <CrossProject>0</CrossProject>
-        <LinkLag>0</LinkLag>
-        <LagFormat>5</LagFormat>
-      </PredecessorLink>
-    </Task>
-    <Task>
-      <UID>57</UID>
-      <ID>57</ID>
-      <Name>Запуск frontend</Name>
-      <Type>2</Type>
-      <IsNull>0</IsNull>
-      <WBS>M3</WBS>
-      <OutlineNumber>57</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
-      <Priority>500</Priority>
-      <Start>2026-11-26T12:00:00</Start>
-      <Finish>2026-11-26T12:00:00</Finish>
-      <Duration>PT0H0M0S</Duration>
-      <DurationFormat>5</DurationFormat>
-      <Work>PT0H0M0S</Work>
-      <EffortDriven>0</EffortDriven>
-      <Milestone>1</Milestone>
-      <Summary>0</Summary>
-      <PercentComplete>0</PercentComplete>
-      <PercentWorkComplete>0</PercentWorkComplete>
-      <ActualWork>PT0H0M0S</ActualWork>
-      <RemainingDuration>PT0H0M0S</RemainingDuration>
-      <RemainingWork>PT0H0M0S</RemainingWork>
-      <ConstraintType>0</ConstraintType>
-      <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: M3. Этап: Веха. Трудозатраты: 0 чел.-ч.</Notes>
-      <PredecessorLink>
-        <PredecessorUID>18</PredecessorUID>
-        <Type>1</Type>
-        <CrossProject>0</CrossProject>
-        <LinkLag>0</LinkLag>
-        <LagFormat>5</LagFormat>
-      </PredecessorLink>
-    </Task>
-    <Task>
-      <UID>58</UID>
-      <ID>58</ID>
-      <Name>Начало реализации с 26 ноября</Name>
-      <Type>2</Type>
-      <IsNull>0</IsNull>
-      <WBS>M4</WBS>
-      <OutlineNumber>58</OutlineNumber>
-      <OutlineLevel>1</OutlineLevel>
-      <Priority>500</Priority>
-      <Start>2026-11-26T08:00:00</Start>
-      <Finish>2026-11-26T08:00:00</Finish>
-      <Duration>PT0H0M0S</Duration>
-      <DurationFormat>5</DurationFormat>
-      <Work>PT0H0M0S</Work>
-      <EffortDriven>0</EffortDriven>
-      <Milestone>1</Milestone>
-      <Summary>0</Summary>
-      <PercentComplete>0</PercentComplete>
-      <PercentWorkComplete>0</PercentWorkComplete>
-      <ActualWork>PT0H0M0S</ActualWork>
-      <RemainingDuration>PT0H0M0S</RemainingDuration>
-      <RemainingWork>PT0H0M0S</RemainingWork>
-      <ConstraintType>4</ConstraintType>
-      <CalendarUID>1</CalendarUID>
-      <Notes>ИСР: M4. Этап: Веха. Трудозатраты: 0 чел.-ч.</Notes>
-      <ConstraintDate>2026-11-26T08:00:00</ConstraintDate>
-      <PredecessorLink>
-        <PredecessorUID>55</PredecessorUID>
+        <PredecessorUID>22</PredecessorUID>
         <Type>1</Type>
         <CrossProject>0</CrossProject>
         <LinkLag>0</LinkLag>
@@ -2434,9 +2873,9 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T12:00:00</Finish>
+      <Finish>2026-12-09T15:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T10:00:00</Start>
+      <Start>2026-12-09T13:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2446,9 +2885,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T12:00:00</Finish>
+      <Finish>2026-12-09T15:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T10:00:00</Start>
+      <Start>2026-12-09T13:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2458,9 +2897,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T12:00:00</Finish>
+      <Finish>2026-12-09T15:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T10:00:00</Start>
+      <Start>2026-12-09T13:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2470,9 +2909,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T12:00:00</Finish>
+      <Finish>2026-12-09T15:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T10:00:00</Start>
+      <Start>2026-12-09T13:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2542,9 +2981,9 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T10:00:00</Finish>
+      <Finish>2026-12-10T15:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-07T15:00:00</Start>
+      <Start>2026-12-10T10:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -2554,9 +2993,9 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T15:00:00</Finish>
+      <Finish>2026-12-10T10:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T13:00:00</Start>
+      <Start>2026-12-10T08:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2566,9 +3005,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T15:00:00</Finish>
+      <Finish>2026-12-10T10:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T13:00:00</Start>
+      <Start>2026-12-10T08:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2578,9 +3017,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T15:00:00</Finish>
+      <Finish>2026-12-10T10:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T13:00:00</Start>
+      <Start>2026-12-10T08:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2590,9 +3029,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T15:00:00</Finish>
+      <Finish>2026-12-10T10:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-07T13:00:00</Start>
+      <Start>2026-12-10T08:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2662,9 +3101,9 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T14:00:00</Finish>
+      <Finish>2026-12-11T11:00:00</Finish>
       <RemainingWork>PT1H0M0S</RemainingWork>
-      <Start>2026-12-08T13:00:00</Start>
+      <Start>2026-12-11T10:00:00</Start>
       <Units>1</Units>
       <Work>PT1H0M0S</Work>
     </Assignment>
@@ -2674,9 +3113,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T14:00:00</Finish>
+      <Finish>2026-12-11T11:00:00</Finish>
       <RemainingWork>PT1H0M0S</RemainingWork>
-      <Start>2026-12-08T13:00:00</Start>
+      <Start>2026-12-11T10:00:00</Start>
       <Units>1</Units>
       <Work>PT1H0M0S</Work>
     </Assignment>
@@ -2686,9 +3125,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T14:00:00</Finish>
+      <Finish>2026-12-11T11:00:00</Finish>
       <RemainingWork>PT1H0M0S</RemainingWork>
-      <Start>2026-12-08T13:00:00</Start>
+      <Start>2026-12-11T10:00:00</Start>
       <Units>1</Units>
       <Work>PT1H0M0S</Work>
     </Assignment>
@@ -2698,9 +3137,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T14:00:00</Finish>
+      <Finish>2026-12-11T11:00:00</Finish>
       <RemainingWork>PT1H0M0S</RemainingWork>
-      <Start>2026-12-08T13:00:00</Start>
+      <Start>2026-12-11T10:00:00</Start>
       <Units>1</Units>
       <Work>PT1H0M0S</Work>
     </Assignment>
@@ -2710,9 +3149,9 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-09T11:00:00</Finish>
+      <Finish>2026-12-14T11:00:00</Finish>
       <RemainingWork>PT6H0M0S</RemainingWork>
-      <Start>2026-12-08T14:00:00</Start>
+      <Start>2026-12-11T11:00:00</Start>
       <Units>1</Units>
       <Work>PT6H0M0S</Work>
     </Assignment>
@@ -2782,9 +3221,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-03T15:00:00</Finish>
+      <Finish>2026-12-07T12:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-03T13:00:00</Start>
+      <Start>2026-12-07T10:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2818,9 +3257,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-03T12:00:00</Finish>
+      <Finish>2026-12-07T10:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-03T08:00:00</Start>
+      <Start>2026-12-04T13:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -2830,9 +3269,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T10:00:00</Finish>
+      <Finish>2026-12-09T12:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-04T15:00:00</Start>
+      <Start>2026-12-09T08:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -2842,9 +3281,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-07T10:00:00</Finish>
+      <Finish>2026-12-09T12:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-04T15:00:00</Start>
+      <Start>2026-12-09T08:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -2854,9 +3293,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T10:00:00</Finish>
+      <Finish>2026-12-10T15:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-07T15:00:00</Start>
+      <Start>2026-12-10T10:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -2866,9 +3305,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-08T12:00:00</Finish>
+      <Finish>2026-12-11T10:00:00</Finish>
       <RemainingWork>PT2H0M0S</RemainingWork>
-      <Start>2026-12-08T10:00:00</Start>
+      <Start>2026-12-11T08:00:00</Start>
       <Units>1</Units>
       <Work>PT2H0M0S</Work>
     </Assignment>
@@ -2998,7 +3437,7 @@
       <ResourceUID>1</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-11-27T16:00:00</Finish>
+      <Finish>2026-11-30T11:00:00</Finish>
       <RemainingWork>PT11H0M0S</RemainingWork>
       <Start>2026-11-26T13:00:00</Start>
       <Units>1</Units>
@@ -3010,9 +3449,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-01T09:00:00</Finish>
+      <Finish>2026-12-02T09:00:00</Finish>
       <RemainingWork>PT6H0M0S</RemainingWork>
-      <Start>2026-11-30T11:00:00</Start>
+      <Start>2026-12-01T09:00:00</Start>
       <Units>1</Units>
       <Work>PT6H0M0S</Work>
     </Assignment>
@@ -3034,9 +3473,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-01T14:00:00</Finish>
+      <Finish>2026-12-02T14:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-01T09:00:00</Start>
+      <Start>2026-12-02T09:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -3070,7 +3509,7 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-11-27T16:00:00</Finish>
+      <Finish>2026-11-30T11:00:00</Finish>
       <RemainingWork>PT11H0M0S</RemainingWork>
       <Start>2026-11-26T13:00:00</Start>
       <Units>1</Units>
@@ -3082,9 +3521,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-01T16:00:00</Finish>
+      <Finish>2026-12-03T09:00:00</Finish>
       <RemainingWork>PT6H0M0S</RemainingWork>
-      <Start>2026-12-01T09:00:00</Start>
+      <Start>2026-12-02T09:00:00</Start>
       <Units>1</Units>
       <Work>PT6H0M0S</Work>
     </Assignment>
@@ -3094,9 +3533,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-02T11:00:00</Finish>
+      <Finish>2026-12-03T14:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-01T16:00:00</Start>
+      <Start>2026-12-03T09:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -3106,9 +3545,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-02T17:00:00</Finish>
+      <Finish>2026-12-04T12:00:00</Finish>
       <RemainingWork>PT5H0M0S</RemainingWork>
-      <Start>2026-12-02T11:00:00</Start>
+      <Start>2026-12-03T14:00:00</Start>
       <Units>1</Units>
       <Work>PT5H0M0S</Work>
     </Assignment>
@@ -3130,9 +3569,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-01T10:00:00</Finish>
+      <Finish>2026-12-02T10:00:00</Finish>
       <RemainingWork>PT11H0M0S</RemainingWork>
-      <Start>2026-11-27T16:00:00</Start>
+      <Start>2026-11-30T11:00:00</Start>
       <Units>1</Units>
       <Work>PT11H0M0S</Work>
     </Assignment>
@@ -3142,9 +3581,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-02T09:00:00</Finish>
+      <Finish>2026-12-03T11:00:00</Finish>
       <RemainingWork>PT7H0M0S</RemainingWork>
-      <Start>2026-12-01T10:00:00</Start>
+      <Start>2026-12-02T10:00:00</Start>
       <Units>1</Units>
       <Work>PT7H0M0S</Work>
     </Assignment>
@@ -3154,7 +3593,7 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-11-27T10:00:00</Finish>
+      <Finish>2026-11-27T12:00:00</Finish>
       <RemainingWork>PT6H0M0S</RemainingWork>
       <Start>2026-11-26T13:00:00</Start>
       <Units>1</Units>
@@ -3166,9 +3605,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-03T09:00:00</Finish>
+      <Finish>2026-12-04T14:00:00</Finish>
       <RemainingWork>PT6H0M0S</RemainingWork>
-      <Start>2026-12-02T11:00:00</Start>
+      <Start>2026-12-03T14:00:00</Start>
       <Units>1</Units>
       <Work>PT6H0M0S</Work>
     </Assignment>
@@ -3190,9 +3629,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-03T15:00:00</Finish>
+      <Finish>2026-12-07T12:00:00</Finish>
       <RemainingWork>PT5H0M0S</RemainingWork>
-      <Start>2026-12-03T09:00:00</Start>
+      <Start>2026-12-04T14:00:00</Start>
       <Units>1</Units>
       <Work>PT5H0M0S</Work>
     </Assignment>
@@ -3214,9 +3653,9 @@
       <ResourceUID>3</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-02T17:00:00</Finish>
+      <Finish>2026-12-04T12:00:00</Finish>
       <RemainingWork>PT7H0M0S</RemainingWork>
-      <Start>2026-12-02T09:00:00</Start>
+      <Start>2026-12-03T11:00:00</Start>
       <Units>1</Units>
       <Work>PT7H0M0S</Work>
     </Assignment>
@@ -3226,9 +3665,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-11-30T11:00:00</Finish>
+      <Finish>2026-12-01T09:00:00</Finish>
       <RemainingWork>PT9H0M0S</RemainingWork>
-      <Start>2026-11-27T10:00:00</Start>
+      <Start>2026-11-27T13:00:00</Start>
       <Units>1</Units>
       <Work>PT9H0M0S</Work>
     </Assignment>
@@ -3238,9 +3677,9 @@
       <ResourceUID>2</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-03T14:00:00</Finish>
+      <Finish>2026-12-07T11:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-03T09:00:00</Start>
+      <Start>2026-12-04T14:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -3250,9 +3689,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-04T10:00:00</Finish>
+      <Finish>2026-12-08T10:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-03T15:00:00</Start>
+      <Start>2026-12-07T13:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
@@ -3262,9 +3701,9 @@
       <ResourceUID>4</ResourceUID>
       <PercentWorkComplete>0</PercentWorkComplete>
       <ActualWork>PT0H0M0S</ActualWork>
-      <Finish>2026-12-04T15:00:00</Finish>
+      <Finish>2026-12-08T15:00:00</Finish>
       <RemainingWork>PT4H0M0S</RemainingWork>
-      <Start>2026-12-04T10:00:00</Start>
+      <Start>2026-12-08T10:00:00</Start>
       <Units>1</Units>
       <Work>PT4H0M0S</Work>
     </Assignment>
