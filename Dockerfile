@@ -16,4 +16,4 @@ COPY fridge ./fridge
 COPY --from=frontend /app/frontend/dist ./frontend/dist
 USER fridge
 EXPOSE 8000
-CMD ["sh", "-c", "flask --app fridge seed && exec gunicorn --bind 0.0.0.0:${PORT:-8000} --workers 2 --access-logfile - 'fridge:create_app()'"]
+CMD ["sh", "-c", "flask --app fridge seed && exec gunicorn --no-control-socket --bind 0.0.0.0:${PORT:-8000} --workers 2 --access-logfile - 'fridge:create_app()'"]
