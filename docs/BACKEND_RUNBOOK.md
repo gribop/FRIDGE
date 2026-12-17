@@ -43,7 +43,9 @@ Playwright запустит Flask и проверит ввод эталонно�
 
 ## Стенд Render
 
-Подключите репозиторий через Git-провайдера к рабочему пространству Render и создайте Blueprint из `render.yaml` на ветке `develop` после интеграции изменений. Blueprint описывает Docker-сервис и PostgreSQL 17 в одном регионе. Render передаёт Flask внутренний `DATABASE_URL`, завершает TLS и запускает развёртывание после успешного CI на подключённой ветке. [Документация Render](https://render.com/docs/blueprint-spec)
+Подключите GitHub в Account Settings → Git Deployment Credentials. При установке приложения Render на GitHub укажите только репозиторий стенда. В настройках веб-сервиса выберите Git Credentials с доступом к этому репозиторию и режим After CI Checks Pass. Для стенда в форке используется ветка `codex/denis-backend-devops`. При интеграции в исходный репозиторий можно перенести стенд на `develop`. Подключение только по публичному Git URL позволяет собирать код, но для автоматического развёртывания Render нужны Git credentials. [Подключение GitHub к Render](https://render.com/docs/git-provider)
+
+Blueprint описывает Docker-сервис и PostgreSQL 17 в одном регионе. Render передаёт Flask внутренний `DATABASE_URL` и завершает TLS. Чтобы подтвердить автоматическое обновление, сравните SHA последнего успешного запуска FRIDGE CI с SHA развёртывания в Render. В истории Render у этого развёртывания должен быть автоматический источник запуска. [Развёртывание после CI](https://render.com/docs/deploys#integrating-with-ci)
 
 Для приёмки откройте по HTTPS главную страницу и `/healthz`. Убедитесь, что `GET /api/recipes` возвращает 10 рецептов, а `PLAYWRIGHT_BASE_URL` указывает на HTTPS-стенд для проверки эталонного запроса. После повторного развёртывания повторите проверку количества рецептов и дефицита `20` г моркови. Сохраните адрес и результаты проверок.
 
